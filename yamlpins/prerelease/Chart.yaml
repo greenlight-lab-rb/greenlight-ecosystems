@@ -1,0 +1,14 @@
+apiVersion: v2
+name: platform-services
+type: application
+version: 1.0.0
+# Mirrors UiPath/service-fabric-packaging's Services_Installer/helm/
+# platform-services/Chart.yaml, whose uipath-clients pin moves to a later
+# pre-release build of the same version (TOD-909).
+dependencies:
+  - name: feature-flags-service
+    repository: oci://ghcr.io/greenlight-lab-rb/helm
+    version: 1.0.1
+  - name: uipath-clients
+    repository: oci://ghcr.io/greenlight-lab-rb/helm
+    version: 100.4425.2-beta0020-13934529
