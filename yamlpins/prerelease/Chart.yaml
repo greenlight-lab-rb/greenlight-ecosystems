@@ -11,4 +11,4 @@ dependencies:
     version: 1.0.1
   - name: uipath-clients
     repository: oci://ghcr.io/greenlight-lab-rb/helm
-    version: 100.4425.2-beta0020-13934529
+    version: 100.4425.2-beta0023-13946397
